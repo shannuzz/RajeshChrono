@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rajesh Chrono - Every second tells a story.">
+    <title>RAJESH CHRONO | Every Second Tells a Story</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">RAJESH <span>CHRONO.</span></div>
+        <a href="#create" class="nav-btn">Create Event +</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="tagline">YOUR TIME. YOUR MOMENTS.</span>
+
+            <h1>
+                Every Second<br>
+                Tells a <span>Story.</span>
+            </h1>
+
+            <p>
+                Life is made of special moments.
+                Don't just wait for them. Count every second.
+            </p>
+
+            <a href="#create" class="primary-btn">
+                Create Your Countdown ↓
+            </a>
+        </div>
+
+        <div class="hero-decoration">
+            <div class="clock-circle">
+                <span>⌛</span>
+            </div>
+            <p>TIME IS YOURS.</p>
+        </div>
+    </header>
+
+    <!-- Event Creation -->
+    <main>
+        <section class="create-section" id="create">
+            <div class="section-heading">
+                <span class="tagline">MAKE IT SPECIAL</span>
+                <h2>Create a Countdown</h2>
+                <p>What are you looking forward to?</p>
+            </div>
+
+            <form id="eventForm">
+                <div class="form-group">
+                    <label for="eventName">Event Name</label>
+                    <input
+                        type="text"
+                        id="eventName"
+                        placeholder="e.g. My Birthday"
+                        maxlength="60"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="eventCategory">Category</label>
+                    <select id="eventCategory" required>
+                        <option value="">Choose a category</option>
+                        <option value="Birthday 🎂">Birthday 🎂</option>
+                        <option value="Exams 📚">Exams 📚</option>
+                        <option value="Travel ✈️">Travel ✈️</option>
+                        <option value="Festival 🎉">Festival 🎉</option>
+                        <option value="Career 💼">Career 💼</option>
+                        <option value="Personal ⭐">Personal ⭐</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventDate">Event Date & Time</label>
+                    <input type="datetime-local" id="eventDate" required>
+                </div>
+
+                <button type="submit" class="primary-btn add-btn">
+                    + Add Countdown
+                </button>
+            </form>
+        </section>
+
+        <!-- Countdown Events -->
+        <section class="events-section">
+            <div class="section-heading">
+                <span class="tagline">YOUR FUTURE MOMENTS</span>
+                <h2>Upcoming Events</h2>
+                <p>Every milestone begins with a moment.</p>
+            </div>
+
+            <div id="eventList" class="event-grid">
+                <div class="empty-state">
+                    <span>⌛</span>
+                    <h3>No events yet!</h3>
+                    <p>Create your first countdown and start looking forward.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>RAJESH <span>CHRONO.</span></h3>
+        <p>Every Second Tells a Story.</p>
+        <p class="copyright">© 2026 Rajesh Chrono. Made with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
